@@ -67111,6 +67111,7 @@
             "description": "Additional text to help anyone filling out this field"
           }
         },
+        "x-fern-type-name": "Static Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -67118,8 +67119,7 @@
           "isRequired": false,
           "displayName": "Post Body",
           "helpText": "Add the body of your post here"
-        },
-        "x-fern-type-name": "Static Field"
+        }
       },
       "CreateFieldRequestOptionField": {
         "title": "Option Field",
@@ -67160,6 +67160,7 @@
             "$ref": "#/components/schemas/CreateFieldRequestOptionFieldMetadata"
           }
         },
+        "x-fern-type-name": "Option Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -67180,8 +67181,7 @@
               }
             ]
           }
-        },
-        "x-fern-type-name": "Option Field"
+        }
       },
       "CreateFieldRequestReferenceField": {
         "title": "Reference Field",
@@ -67222,6 +67222,7 @@
             "$ref": "#/components/schemas/CreateFieldRequestReferenceFieldMetadata"
           }
         },
+        "x-fern-type-name": "Reference Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbd",
           "isEditable": true,
@@ -67232,8 +67233,7 @@
           "metadata": {
             "collectionId": "63692ab61fb2852f582ba8f5"
           }
-        },
-        "x-fern-type-name": "Reference Field"
+        }
       },
       "CreateField200ResponseStaticField": {
         "title": "Static Field",
@@ -67272,6 +67272,7 @@
             "description": "Additional text to help anyone filling out this field"
           }
         },
+        "x-fern-type-name": "Static Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -67279,8 +67280,7 @@
           "isRequired": false,
           "displayName": "Post Body",
           "helpText": "Add the body of your post here"
-        },
-        "x-fern-type-name": "Static Field"
+        }
       },
       "CreateField200ResponseOptionField": {
         "title": "Option Field",
@@ -67321,6 +67321,7 @@
             "$ref": "#/components/schemas/CreateField200ResponseOptionFieldMetadata"
           }
         },
+        "x-fern-type-name": "Option Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -67341,8 +67342,7 @@
               }
             ]
           }
-        },
-        "x-fern-type-name": "Option Field"
+        }
       },
       "CreateField200ResponseReferenceField": {
         "title": "Reference Field",
@@ -67383,6 +67383,7 @@
             "$ref": "#/components/schemas/CreateField200ResponseReferenceFieldMetadata"
           }
         },
+        "x-fern-type-name": "Reference Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbd",
           "isEditable": true,
@@ -67393,8 +67394,7 @@
           "metadata": {
             "collectionId": "63692ab61fb2852f582ba8f5"
           }
-        },
-        "x-fern-type-name": "Reference Field"
+        }
       },
       "UpdateField200ResponseValidationsAdditionalProperties": {
         "oneOf": [
@@ -67470,6 +67470,7 @@
           }
         },
         "description": "A Collection Item represents a single entry in your collection. Each item includes:\n\n- **System metadata** - Automatically managed fields like IDs and timestamp \u003Cbr/\u003E\n- **Status flags** - Controls for managing content state: \u0060isDraft\u0060, \u0060isArchived \u0060\u003Cbr/\u003E\n- **Content fields** - Stored in \u0060fieldData\u0060. Each item needs a \u0060name\u0060 and \u0060slug\u0060, and may include additional fields matching your collection\u0027s schema definition.\n",
+        "x-fern-type-name": "Single Item",
         "example": {
           "isArchived": false,
           "isDraft": false,
@@ -67511,8 +67512,7 @@
               "url": "/files/62b720ef280c7a7a3be8cab3_document.pdf"
             }
           }
-        },
-        "x-fern-type-name": "Single Item"
+        }
       },
       "CreateItemRequestMultipleItems": {
         "title": "Multiple Items",
@@ -67750,6 +67750,7 @@
           }
         },
         "description": "A Collection Item represents a single entry in your collection. Each item includes:\n\n- **System metadata** - Automatically managed fields like IDs and timestamp \u003Cbr/\u003E\n- **Status flags** - Controls for managing content state: \u0060isDraft\u0060, \u0060isArchived \u0060\u003Cbr/\u003E\n- **Content fields** - Stored in \u0060fieldData\u0060. Each item needs a \u0060name\u0060 and \u0060slug\u0060, and may include additional fields matching your collection\u0027s schema definition.\n",
+        "x-fern-type-name": "Single Live Item",
         "example": {
           "id": "42b720ef280c7a7a3be8cabe",
           "cmsLocaleId": "653ad57de882f528b32e810e",
@@ -67796,8 +67797,7 @@
               "url": "/files/62b720ef280c7a7a3be8cab3_document.pdf"
             }
           }
-        },
-        "x-fern-type-name": "Single Live Item"
+        }
       },
       "CreateItemLiveRequestMultipleLiveItems": {
         "title": "Multiple Live Items",
@@ -67837,14 +67837,14 @@
           }
         },
         "description": "An array of Item IDs in a single locale",
+        "x-fern-type-name": "Item IDs",
         "example": {
           "itemIds": [
             "643fd856d66b6528195ee2ca",
             "643fd856d66b6528195ee2cb",
             "643fd856d66b6528195ee2cc"
           ]
-        },
-        "x-fern-type-name": "Item IDs"
+        }
       },
       "PublishItemRequestItemIDsWithLocales": {
         "title": "Item IDs with Locales",
@@ -67858,6 +67858,7 @@
           }
         },
         "description": "An array of Item IDs with included \u0060cmsLocaleIds\u0060",
+        "x-fern-type-name": "Item IDs with Locales",
         "example": {
           "value": {
             "items": [
@@ -67877,8 +67878,7 @@
               }
             ]
           }
-        },
-        "x-fern-type-name": "Item IDs with Locales"
+        }
       },
       "GetStaticContent200ResponseNodesItem": {
         "oneOf": [
@@ -68285,6 +68285,7 @@
             "description": "Additional text to help anyone filling out this field"
           }
         },
+        "x-fern-type-name": "Static Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -68292,8 +68293,7 @@
           "isRequired": false,
           "displayName": "Post Body",
           "helpText": "Add the body of your post here"
-        },
-        "x-fern-type-name": "Static Field"
+        }
       },
       "CreateCollectionRequestFieldsItemOptionField": {
         "title": "Option Field",
@@ -68334,6 +68334,7 @@
             "$ref": "#/components/schemas/CreateCollectionRequestFieldsItemOptionFieldMetadata"
           }
         },
+        "x-fern-type-name": "Option Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbc",
           "isEditable": true,
@@ -68354,8 +68355,7 @@
               }
             ]
           }
-        },
-        "x-fern-type-name": "Option Field"
+        }
       },
       "CreateCollectionRequestFieldsItemReferenceField": {
         "title": "Reference Field",
@@ -68396,6 +68396,7 @@
             "$ref": "#/components/schemas/CreateCollectionRequestFieldsItemReferenceFieldMetadata"
           }
         },
+        "x-fern-type-name": "Reference Field",
         "example": {
           "id": "562ac0395358780a1f5e6fbd",
           "isEditable": true,
@@ -68406,8 +68407,7 @@
           "metadata": {
             "collectionId": "63692ab61fb2852f582ba8f5"
           }
-        },
-        "x-fern-type-name": "Reference Field"
+        }
       },
       "CreateCollection200ResponseFieldsItemValidationsAdditionalPropertiesOneOf5": {
         "type": "object",
@@ -73488,18 +73488,7 @@
           "attributes": {
             "$ref": "#/components/schemas/GetPageCustomCode200ResponseScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "AddCustomCodeToPageRequestScriptsItem": {
         "required": [
@@ -73524,18 +73513,7 @@
           "attributes": {
             "$ref": "#/components/schemas/AddCustomCodeToPageRequestScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "AddCustomCodeToPage200ResponseScriptsItem": {
         "required": [
@@ -73560,18 +73538,7 @@
           "attributes": {
             "$ref": "#/components/schemas/AddCustomCodeToPage200ResponseScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "GetSiteCustomCode200ResponseScriptsItem": {
         "required": [
@@ -73596,18 +73563,7 @@
           "attributes": {
             "$ref": "#/components/schemas/GetSiteCustomCode200ResponseScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "AddCustomCodeTositeRequestScriptsItem": {
         "required": [
@@ -73632,18 +73588,7 @@
           "attributes": {
             "$ref": "#/components/schemas/AddCustomCodeTositeRequestScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "AddCustomCodeTosite200ResponseScriptsItem": {
         "required": [
@@ -73668,18 +73613,7 @@
           "attributes": {
             "$ref": "#/components/schemas/AddCustomCodeTosite200ResponseScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "GetScripts200ResponseRegisteredScriptsItem": {
         "type": "object",
@@ -89205,18 +89139,7 @@
           "attributes": {
             "$ref": "#/components/schemas/GetSiteCustomCodeBlocks200ResponseBlocksItemScriptsItemAttributes"
           }
-        },
-        "example": [
-          {
-            "id": "cms_slider"
-          },
-          {
-            "location": "header"
-          },
-          {
-            "version": "1.0.0"
-          }
-        ]
+        }
       },
       "ListAssets200ResponseAssetsItemVariantsItem": {
         "required": [
