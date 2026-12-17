@@ -2,7 +2,7 @@
   "descriptionHash": "7491B4DD295D6C62DE61E652DCBC8AAB2FAA1841A18CB174787B6928BC3B3BA4E58BB9CDDC9A8EC7D7A5AEB94EC56942D34D04781E7070B53927D899E6035EE7",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "WebflowOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Webflow.OpenApiClient",
